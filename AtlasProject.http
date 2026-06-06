@@ -1,0 +1,6 @@
+@AtlasProject_HostAddress = http://localhost:5141
+
+GET {{AtlasProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
